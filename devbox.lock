@@ -525,51 +525,41 @@
         }
       }
     },
-    "sqlx-cli@0.8.6": {
-      "last_modified": "2026-05-21T08:15:18Z",
-      "resolved": "github:NixOS/nixpkgs/4a29d733e8a7d5b824c3d8c958a946a9867b3eb2#sqlx-cli",
+    "sqlx-cli@0.9.1": {
+      "last_modified": "2026-12-08T14:15:20Z",
+      "resolved": "github:NixOS/nixpkgs/9215894a320ddc5c43b6bae70a5aee66b7fe061a#sqlx-cli",
       "source": "devbox-search",
-      "version": "0.8.6",
+      "version": "0.9.1",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/5icfnqhb8mbdmcfpq2jzj2l6hyca26mb-sqlx-cli-0.8.6",
+              "path": "/nix/store/v42a09ryy9sisxbhc8mghaaq7y36fhh6-sqlx-cli-0.9.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/5icfnqhb8mbdmcfpq2jzj2l6hyca26mb-sqlx-cli-0.8.6"
+          "store_path": "/nix/store/v42a09ryy9sisxbhc8mghaaq7y36fhh6-sqlx-cli-0.9.1"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/jxgd3n2rs71r28b0izf66g3ys2mq86q9-sqlx-cli-0.8.6",
+              "path": "/nix/store/0ww18zja0jy3yz1p019mfnx9alfw8b1m-sqlx-cli-0.9.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/jxgd3n2rs71r28b0izf66g3ys2mq86q9-sqlx-cli-0.8.6"
-        },
-        "x86_64-darwin": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/cgz0zaiky83f5zj9gjxjalqj82qdyj4c-sqlx-cli-0.8.6",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/cgz0zaiky83f5zj9gjxjalqj82qdyj4c-sqlx-cli-0.8.6"
+          "store_path": "/nix/store/0ww18zja0jy3yz1p019mfnx9alfw8b1m-sqlx-cli-0.9.1"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/bhwi716qa64gsdzxzgnr4yqmv6k5a9yi-sqlx-cli-0.8.6",
+              "path": "/nix/store/bv8djiwr4c4q49qcrll2w8ykpr8crjd9-sqlx-cli-0.9.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/bhwi716qa64gsdzxzgnr4yqmv6k5a9yi-sqlx-cli-0.8.6"
+          "store_path": "/nix/store/bv8djiwr4c4q49qcrll2w8ykpr8crjd9-sqlx-cli-0.9.1"
         }
       }
     }
