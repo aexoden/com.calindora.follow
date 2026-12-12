@@ -1,41 +1,41 @@
 {
   "lockfile_version": "1",
   "packages": {
-    "cargo-deny@0.20.2": {
-      "last_modified": "2026-10-02T22:55:44Z",
-      "resolved": "github:NixOS/nixpkgs/55ba7f49ef2962b42cbd126522b7df5f95037679#cargo-deny",
+    "cargo-deny@0.22.3": {
+      "last_modified": "2026-12-10T05:00:50Z",
+      "resolved": "github:NixOS/nixpkgs/aa994752b26810444f71141fd14eb427c0748824#cargo-deny",
       "source": "devbox-search",
-      "version": "0.20.2",
+      "version": "0.22.3",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/2hfpfpznmzq7a169zfgmj20f355wrs6n-cargo-deny-0.20.2",
+              "path": "/nix/store/h8g7qim1f9a25gwa2jg9k41732nd9vw1-cargo-deny-0.22.3",
               "default": true
             }
           ],
-          "store_path": "/nix/store/2hfpfpznmzq7a169zfgmj20f355wrs6n-cargo-deny-0.20.2"
+          "store_path": "/nix/store/h8g7qim1f9a25gwa2jg9k41732nd9vw1-cargo-deny-0.22.3"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/0rjb249ap4833mr2lr4npcq6j893q09q-cargo-deny-0.20.2",
+              "path": "/nix/store/4ls6yfbiq6ralma1va7z0cc3a7q8sbk2-cargo-deny-0.22.3",
               "default": true
             }
           ],
-          "store_path": "/nix/store/0rjb249ap4833mr2lr4npcq6j893q09q-cargo-deny-0.20.2"
+          "store_path": "/nix/store/4ls6yfbiq6ralma1va7z0cc3a7q8sbk2-cargo-deny-0.22.3"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/awlky4pcmv00g5wm1kcqv5fk2k670k8z-cargo-deny-0.20.2",
+              "path": "/nix/store/z37dqzizm6gxbqwvcdqnzbqz5vx21gir-cargo-deny-0.22.3",
               "default": true
             }
           ],
-          "store_path": "/nix/store/awlky4pcmv00g5wm1kcqv5fk2k670k8z-cargo-deny-0.20.2"
+          "store_path": "/nix/store/z37dqzizm6gxbqwvcdqnzbqz5vx21gir-cargo-deny-0.22.3"
         }
       }
     },
