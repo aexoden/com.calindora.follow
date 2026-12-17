@@ -1,41 +1,41 @@
 {
   "lockfile_version": "1",
   "packages": {
-    "cargo-deny@0.20.2": {
-      "last_modified": "2026-10-02T22:55:44Z",
-      "resolved": "github:NixOS/nixpkgs/55ba7f49ef2962b42cbd126522b7df5f95037679#cargo-deny",
+    "cargo-deny@0.22.3": {
+      "last_modified": "2026-12-15T06:00:05Z",
+      "resolved": "github:NixOS/nixpkgs/082643466abda56ec087bdb1279e1e1777d9c5ca#cargo-deny",
       "source": "devbox-search",
-      "version": "0.20.2",
+      "version": "0.22.3",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/2hfpfpznmzq7a169zfgmj20f355wrs6n-cargo-deny-0.20.2",
+              "path": "/nix/store/1c4r6mfc20s2r3lg629qhyr45g9rsrv6-cargo-deny-0.22.3",
               "default": true
             }
           ],
-          "store_path": "/nix/store/2hfpfpznmzq7a169zfgmj20f355wrs6n-cargo-deny-0.20.2"
+          "store_path": "/nix/store/1c4r6mfc20s2r3lg629qhyr45g9rsrv6-cargo-deny-0.22.3"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/0rjb249ap4833mr2lr4npcq6j893q09q-cargo-deny-0.20.2",
+              "path": "/nix/store/xnx8ax6wxd16v77s8d0ajp3b5pi4nhz9-cargo-deny-0.22.3",
               "default": true
             }
           ],
-          "store_path": "/nix/store/0rjb249ap4833mr2lr4npcq6j893q09q-cargo-deny-0.20.2"
+          "store_path": "/nix/store/xnx8ax6wxd16v77s8d0ajp3b5pi4nhz9-cargo-deny-0.22.3"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/awlky4pcmv00g5wm1kcqv5fk2k670k8z-cargo-deny-0.20.2",
+              "path": "/nix/store/imc00gg6nxn5yrkbdw3q6zzrds9l6sim-cargo-deny-0.22.3",
               "default": true
             }
           ],
-          "store_path": "/nix/store/awlky4pcmv00g5wm1kcqv5fk2k670k8z-cargo-deny-0.20.2"
+          "store_path": "/nix/store/imc00gg6nxn5yrkbdw3q6zzrds9l6sim-cargo-deny-0.22.3"
         }
       }
     },
