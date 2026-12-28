@@ -486,42 +486,42 @@
         }
       }
     },
-    "rustup@1.29.3": {
-      "last_modified": "2026-11-06T15:06:19Z",
+    "rustup@1.29.4": {
+      "last_modified": "2026-12-26T05:38:13Z",
       "plugin_version": "0.0.1",
-      "resolved": "github:NixOS/nixpkgs/4fe25e12eb9f4c744966dd3de5a05246cf098601#rustup",
+      "resolved": "github:NixOS/nixpkgs/dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0#rustup",
       "source": "devbox-search",
-      "version": "1.29.3",
+      "version": "1.29.4",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/inb4c7xy0y8b7j1hamm8x5l5w113r5n2-rustup-1.29.3",
+              "path": "/nix/store/aya1jqybw7hm91m2nmd7zjj7bd3rcy4x-rustup-1.29.4",
               "default": true
             }
           ],
-          "store_path": "/nix/store/inb4c7xy0y8b7j1hamm8x5l5w113r5n2-rustup-1.29.3"
+          "store_path": "/nix/store/aya1jqybw7hm91m2nmd7zjj7bd3rcy4x-rustup-1.29.4"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/74bs4zq7y2wzy1vj927933f47kha2sbd-rustup-1.29.3",
+              "path": "/nix/store/dcdfyawl4kmb29r1i85a1ayq5xhfz4y9-rustup-1.29.4",
               "default": true
             }
           ],
-          "store_path": "/nix/store/74bs4zq7y2wzy1vj927933f47kha2sbd-rustup-1.29.3"
+          "store_path": "/nix/store/dcdfyawl4kmb29r1i85a1ayq5xhfz4y9-rustup-1.29.4"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/4n4146gidk2ihq7xvwcpqymwxv64px6l-rustup-1.29.3",
+              "path": "/nix/store/l13jpzg73ygdvjfg4cppiz5vqnza7ma0-rustup-1.29.4",
               "default": true
             }
           ],
-          "store_path": "/nix/store/4n4146gidk2ihq7xvwcpqymwxv64px6l-rustup-1.29.3"
+          "store_path": "/nix/store/l13jpzg73ygdvjfg4cppiz5vqnza7ma0-rustup-1.29.4"
         }
       }
     },
