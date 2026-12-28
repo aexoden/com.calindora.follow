@@ -1,41 +1,41 @@
 {
   "lockfile_version": "1",
   "packages": {
-    "cargo-deny@0.20.2": {
-      "last_modified": "2026-10-02T22:55:44Z",
-      "resolved": "github:NixOS/nixpkgs/55ba7f49ef2962b42cbd126522b7df5f95037679#cargo-deny",
+    "cargo-deny@0.22.3": {
+      "last_modified": "2026-12-26T05:38:13Z",
+      "resolved": "github:NixOS/nixpkgs/dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0#cargo-deny",
       "source": "devbox-search",
-      "version": "0.20.2",
+      "version": "0.22.3",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/2hfpfpznmzq7a169zfgmj20f355wrs6n-cargo-deny-0.20.2",
+              "path": "/nix/store/izpnaiabw2cckjafb19r182nlzvay31s-cargo-deny-0.22.3",
               "default": true
             }
           ],
-          "store_path": "/nix/store/2hfpfpznmzq7a169zfgmj20f355wrs6n-cargo-deny-0.20.2"
+          "store_path": "/nix/store/izpnaiabw2cckjafb19r182nlzvay31s-cargo-deny-0.22.3"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/0rjb249ap4833mr2lr4npcq6j893q09q-cargo-deny-0.20.2",
+              "path": "/nix/store/zyr5jd41jd19jai1l2ky2cyi2agqasn5-cargo-deny-0.22.3",
               "default": true
             }
           ],
-          "store_path": "/nix/store/0rjb249ap4833mr2lr4npcq6j893q09q-cargo-deny-0.20.2"
+          "store_path": "/nix/store/zyr5jd41jd19jai1l2ky2cyi2agqasn5-cargo-deny-0.22.3"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/awlky4pcmv00g5wm1kcqv5fk2k670k8z-cargo-deny-0.20.2",
+              "path": "/nix/store/mr9xhw6a9pkq3z421xhbhbsf7p0nazx9-cargo-deny-0.22.3",
               "default": true
             }
           ],
-          "store_path": "/nix/store/awlky4pcmv00g5wm1kcqv5fk2k670k8z-cargo-deny-0.20.2"
+          "store_path": "/nix/store/mr9xhw6a9pkq3z421xhbhbsf7p0nazx9-cargo-deny-0.22.3"
         }
       }
     },
